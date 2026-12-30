@@ -1,0 +1,20 @@
+{
+  "name": "escrow-auto-mm",
+  "version": "1.0.0",
+  "description": "Discord trade coordination and ticket management",
+  "private": true,
+  "main": "index.js",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js && node --check database.js && node --check config.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.22.1",
+    "bitcoinjs-lib": "^6.1.7",
+    "ethers": "^6.15.0",
+    "bs58": "^6.0.0"
+  }
+}
